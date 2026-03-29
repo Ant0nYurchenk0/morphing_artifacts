@@ -1,0 +1,11 @@
+{
+  "cost_before": 3,
+  "cost_after_stage1": null,
+  "cost_after_stage2": 2,
+  "cost_after_stage3": null,
+  "cost_final": 2,
+  "stages_run": [
+    "manifoldplus"
+  ],
+  "face_count_final": 514788
+}

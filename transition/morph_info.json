@@ -1,0 +1,9 @@
+{
+  "method": "differential_two_phase",
+  "n_optimization_steps": 4000,
+  "n_views": 18,
+  "n_frames": 40,
+  "device": "cuda",
+  "final_offset_mean": 0.029487967491149902,
+  "final_offset_max": 0.19587023556232452
+}

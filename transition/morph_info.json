@@ -1,0 +1,6 @@
+{
+  "method": "sdf",
+  "grid_resolution": 64,
+  "n_frames": 30,
+  "frames_saved": 30
+}

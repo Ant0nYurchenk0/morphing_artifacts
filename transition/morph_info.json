@@ -1,0 +1,6 @@
+{
+  "method": "differential_three_phase",
+  "n_frames": 40,
+  "device": "cuda",
+  "offsets_source": "/app/morphing_pipeline/sessions/2026-04-09_171756_8b94653c/diff_offsets_refined.npy"
+}

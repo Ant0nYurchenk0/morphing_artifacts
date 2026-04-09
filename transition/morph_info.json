@@ -1,0 +1,6 @@
+{
+  "method": "ot_smooth_shape_blend",
+  "n_frames": 60,
+  "mcf_steps": 400,
+  "swapped": true
+}

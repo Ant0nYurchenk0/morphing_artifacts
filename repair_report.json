@@ -1,0 +1,12 @@
+{
+  "cost_before": 2,
+  "cost_after_stage1": 0,
+  "cost_after_stage2": 2,
+  "cost_after_stage3": null,
+  "cost_final": 2,
+  "stages_run": [
+    "pymeshlab",
+    "manifoldplus"
+  ],
+  "face_count_final": 731326
+}

@@ -1,0 +1,21 @@
+{
+  "method": "ot_direct_interp_smoothed",
+  "n_frames": 60,
+  "mcf_steps": 400,
+  "mcf_step_size": 0.0075,
+  "laplacian_refresh": 50,
+  "swapped": true,
+  "mesh1_verts": 4002,
+  "mesh2_verts": 98,
+  "ot_subsampled": true,
+  "ot_n_original": 4002,
+  "ot_n_subsampled": 3000,
+  "ot_collapsed_targets": 98,
+  "correspondence_smoothing": {
+    "n_iters": 10,
+    "lambda": 0.5,
+    "mean_shift": 0.34226797470639847,
+    "max_shift": 1.3533671405366705
+  },
+  "sharpen_start": 0.85
+}

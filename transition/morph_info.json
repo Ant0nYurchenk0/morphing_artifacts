@@ -1,0 +1,7 @@
+{
+  "method": "differential_two_phase",
+  "n_optimization_steps": 800,
+  "n_frames": 40,
+  "offset_mean": 0.08998295664787292,
+  "offset_max": 0.11431299895048141
+}

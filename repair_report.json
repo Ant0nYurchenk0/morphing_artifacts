@@ -1,0 +1,9 @@
+{
+  "cost_before": 4,
+  "cost_after_stage1": 2,
+  "cost_final": 2,
+  "stages_run": [
+    "pymeshlab"
+  ],
+  "face_count_final": 136000
+}
